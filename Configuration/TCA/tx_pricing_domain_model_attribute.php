@@ -20,7 +20,6 @@ return [
         'enablecolumns' => [
             'disabled' => 'hidden',
         ],
-        'searchFields' => 'title',
         'hideTable' => true,
         'security' => [
             'ignorePageTypeRestriction' => true,
@@ -63,6 +62,7 @@ return [
             'displayCond' => 'FIELD:value_type:IN:number,percent',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 10,
                 'eval' => 'trim',
             ],
@@ -72,6 +72,7 @@ return [
             'description' => $ll . 'attribute.footnote.hint',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 40,
                 'eval' => 'trim',
             ],

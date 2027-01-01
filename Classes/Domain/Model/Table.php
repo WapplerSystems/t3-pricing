@@ -37,14 +37,16 @@ class Table extends AbstractEntity
 
     public function __construct()
     {
-        $this->plans = new ObjectStorage();
-        $this->groups = new ObjectStorage();
+        $this->initializeObject();
     }
 
+    /**
+     * Extbase calls this instead of the constructor when it reconstitutes a record.
+     */
     public function initializeObject(): void
     {
-        $this->plans ??= new ObjectStorage();
-        $this->groups ??= new ObjectStorage();
+        $this->plans = new ObjectStorage();
+        $this->groups = new ObjectStorage();
     }
 
     public function getTitle(): string { return $this->title; }

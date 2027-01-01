@@ -7,6 +7,7 @@ namespace WapplerSystems\Pricing\Controller;
 use Psr\Http\Message\ResponseInterface;
 use TYPO3\CMS\Core\Site\Entity\SiteLanguage;
 use TYPO3\CMS\Extbase\Mvc\Controller\ActionController;
+use WapplerSystems\Pricing\Domain\Model\Table;
 use WapplerSystems\Pricing\Domain\Repository\TableRepository;
 use WapplerSystems\Pricing\View\TablePresenter;
 
@@ -22,7 +23,7 @@ class TableController extends ActionController
         $uid = (int)($this->settings['table'] ?? 0);
         $table = $uid > 0 ? $this->tableRepository->findByUid($uid) : null;
 
-        if ($table === null) {
+        if (!$table instanceof Table) {
             $this->view->assign('missing', true);
             return $this->htmlResponse();
         }
