@@ -33,14 +33,16 @@ class Plan extends AbstractEntity
 
     public function __construct()
     {
-        $this->prices = new ObjectStorage();
-        $this->attributeValues = new ObjectStorage();
+        $this->initializeObject();
     }
 
+    /**
+     * Extbase calls this instead of the constructor when it reconstitutes a record.
+     */
     public function initializeObject(): void
     {
-        $this->prices ??= new ObjectStorage();
-        $this->attributeValues ??= new ObjectStorage();
+        $this->prices = new ObjectStorage();
+        $this->attributeValues = new ObjectStorage();
     }
 
     public function getTitle(): string { return $this->title; }

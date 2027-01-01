@@ -27,12 +27,15 @@ class Group extends AbstractEntity
 
     public function __construct()
     {
-        $this->attributes = new ObjectStorage();
+        $this->initializeObject();
     }
 
+    /**
+     * Extbase calls this instead of the constructor when it reconstitutes a record.
+     */
     public function initializeObject(): void
     {
-        $this->attributes ??= new ObjectStorage();
+        $this->attributes = new ObjectStorage();
     }
 
     public function getTitle(): string { return $this->title; }
