@@ -7,6 +7,10 @@ in the browser, without a page reload and without breaking the page cache.
 
 ![Plan cards with currency, billing and VAT switches](Documentation/Images/Cards.png)
 
+## Demo
+
+Live demo on the TYPO3 v14 playground: <https://v14.typo3-playground.wappler.systems/pricing>
+
 ## Features
 
 - **Five layouts, one data model** — plan cards, comparison table, cards with
