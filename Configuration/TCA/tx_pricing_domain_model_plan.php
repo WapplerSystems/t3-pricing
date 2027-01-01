@@ -20,7 +20,6 @@ return [
         'enablecolumns' => [
             'disabled' => 'hidden',
         ],
-        'searchFields' => 'title,subtitle,description',
         'hideTable' => true,
         'iconfile' => 'EXT:pricing/Resources/Public/Icons/plan.svg',
         'security' => [
@@ -57,6 +56,7 @@ return [
             'description' => $ll . 'plan.eyebrow.hint',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 30,
                 'eval' => 'trim',
             ],
@@ -85,6 +85,7 @@ return [
             'displayCond' => 'FIELD:favourite:>:0',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 20,
                 'eval' => 'trim',
                 'placeholder' => $ll . 'plan.badge.placeholder',
@@ -96,6 +97,7 @@ return [
             'description' => $ll . 'plan.selectLink.hint',
             'config' => [
                 'type' => 'link',
+                'searchable' => false,
                 'size' => 40,
             ],
         ],
@@ -105,6 +107,7 @@ return [
             'displayCond' => 'FIELD:select_link:REQ:true',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 30,
                 'eval' => 'trim',
             ],
@@ -115,6 +118,7 @@ return [
             'description' => $ll . 'plan.priceNote.hint',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 40,
                 'eval' => 'trim',
             ],

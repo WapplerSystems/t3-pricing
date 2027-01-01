@@ -20,7 +20,6 @@ return [
         'enablecolumns' => [
             'disabled' => 'hidden',
         ],
-        'searchFields' => 'title,description',
         'iconfile' => 'EXT:pricing/Resources/Public/Icons/table.svg',
         'security' => [
             'ignorePageTypeRestriction' => true,
@@ -117,6 +116,7 @@ return [
             'description' => $ll . 'table.selectLabel.hint',
             'config' => [
                 'type' => 'input',
+                'searchable' => false,
                 'size' => 30,
                 'eval' => 'trim',
                 'placeholder' => $ll . 'table.selectLabel.placeholder',

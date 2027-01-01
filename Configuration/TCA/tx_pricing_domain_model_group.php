@@ -20,7 +20,6 @@ return [
         'enablecolumns' => [
             'disabled' => 'hidden',
         ],
-        'searchFields' => 'title',
         'hideTable' => true,
         'iconfile' => 'EXT:pricing/Resources/Public/Icons/group.svg',
         'security' => [
