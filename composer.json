@@ -30,6 +30,9 @@
         "typo3/cms-fluid": "^14.0",
         "typo3/cms-frontend": "^14.0"
     },
+    "require-dev": {
+        "wapplersystems/typo3-security": "dev-main"
+    },
     "suggest": {
         "ext-intl": "Locale-aware number formats per site language"
     },
@@ -41,6 +44,25 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "pricing"
+        }
+    },
+    "repositories": [
+        {
+            "name": "typo3-security",
+            "type": "vcs",
+            "url": "https://github.com/WapplerSystems/typo3-security"
+        }
+    ],
+    "scripts": {
+        "security": "typo3-security"
+    },
+    "config": {
+        "vendor-dir": ".Build/vendor",
+        "bin-dir": ".Build/bin",
+        "allow-plugins": {
+            "phpstan/extension-installer": true,
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
         }
     }
 }

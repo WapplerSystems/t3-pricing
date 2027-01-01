@@ -3,3 +3,8 @@ vendor/
 composer.lock
 .idea/
 Documentation-GENERATED-temp/
+/.cache/
+/var/
+/public/
+.php-cs-fixer.cache
+.phpunit.result.cache
